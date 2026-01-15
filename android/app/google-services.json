@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449385277370",
+    "project_id": "campussphere-ef9d4",
+    "storage_bucket": "campussphere-ef9d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449385277370:android:2c64906131c005b48adf83",
+        "android_client_info": {
+          "package_name": "com.campussphere"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCa5oq3jl5Lfs3F2iUGMo88zdW4p00mWW4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
